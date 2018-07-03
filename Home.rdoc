@@ -1,1 +1,5 @@
-Welcome to the turbo-download-manager wiki!
+= Welcome to the turbo-download-manager wiki!
+
+Please add information that may help other users.
+
+Have a wonderful day!
